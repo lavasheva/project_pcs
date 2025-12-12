@@ -1,0 +1,73 @@
+name: practice_6_7
+description: "MAD Shop Mobile App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Шрифты
+  fonts:
+    - family: NunitoSans
+      fonts:
+        - asset: assets/font/NunitoSans-Regular.ttf
+          weight: 400
+    
+    - family: Poppins
+      fonts:
+        - asset: assets/font/Poppins-Medium.ttf
+          weight: 500
+    
+    - family: Raleway
+      fonts:
+        - asset: assets/font/Raleway-Regular.ttf
+          weight: 400
+        - asset: assets/font/Raleway-Bold.ttf
+          weight: 700
+
+  # Изображения и иконки
+  assets:
+    # Иконки
+    - assets/icons/bag_black.png
+    - assets/icons/bag_white.png
+    - assets/icons/bag.png
+    - assets/icons/bin.png
+    - assets/icons/eye-splash.png
+    - assets/icons/flag.png
+    - assets/icons/heart_red.png
+    - assets/icons/heart_white.png
+    - assets/icons/heart.png
+    - assets/icons/home.png
+    - assets/icons/less.png
+    - assets/icons/more.png
+    
+    # Фоновые изображения
+    - assets/images/background_shapes.png
+    - assets/images/bubbles_create.png
+    - assets/images/bubbles_login.png
+    - assets/images/bubbles_password.png
+    - assets/images/login_background.png
+    - assets/images/logo.png
+    - assets/images/password_background.png
+    - assets/images/product_1.png
+    - assets/images/product_2.png
+    - assets/images/product_3.png
+    - assets/images/product_4.png
+    - assets/images/product_5.png
+    - assets/images/product_6.png
+    
+    # Или можно добавить всю папку целиком:
+    # - assets/icons/
+    # - assets/images/
